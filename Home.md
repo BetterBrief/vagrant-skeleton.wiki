@@ -9,7 +9,7 @@ This **Vagrant Skeleton** is designed to create a base for any PHP web developme
 
 ## Usage
 
-Simply:
+To get the machine up and running ready for code:
 
 1. Download the latest code and place into a local folder
 
@@ -18,4 +18,3 @@ Simply:
 1. Open terminal at you local folder
 
 1. `# vagrant up`
-
