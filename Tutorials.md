@@ -14,15 +14,22 @@ Open your favourite CLI client, these commands should work on *nix systems and W
 
 Navigate to a location where you want to manage your files, for the purpose of this example it'll be `~/sites`
 
+#### Step 1
+
 ```
+# mkdir ~/sites
 # cd ~/sites
 ```
+
+#### Step 2
 
 Then we need to grab the latest Skeleton files from the GitHub repository. This will "clone" the repository into the folder `~/sites/new-project`
 
 ```
 # git clone https://github.com/BetterBrief/vagrant-skeleton.git new-project
 ```
+
+#### Step 3
 
 (Optional) Once this is complete, we can remove the .git folder from the `new-project` folder, as we probably don't want it to be versioned at this time
 
@@ -34,6 +41,8 @@ Windows:
 # del new-project/.git -R -Force
 ```
 
+#### Step 4
+
 Next change directory into `new-project` and create a `www` folder, this will be our "webroot". Then we need to run `vagrant up` to create our VM
 
 ```
@@ -44,6 +53,8 @@ Next change directory into `new-project` and create a `www` folder, this will be
 
 This can take a few minutes, especially if you need to download the OS image (this will be cached locally once you have it)
 
+#### Step 5
+
 Once the machine is booted and provisioned you need to SSH into the vagrant machine (this can be trickier on windows) and set up the SilverStripe project using composer
 
 ```
@@ -53,7 +64,9 @@ Once the machine is booted and provisioned you need to SSH into the vagrant mach
 # composer create-project silverstripe/installer html
 ```
 
-Once this has run, navigate to `http://localhost:8080` and voila, a new SilverStripe site ready for you to play with.
+#### Step 6
+
+Once this has run, navigate to `http://localhost:8080` and voilà, a new SilverStripe site ready for you to play with.
 
 ### Extra resources
 
