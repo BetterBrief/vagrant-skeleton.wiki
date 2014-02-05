@@ -53,7 +53,7 @@ Once the machine is booted and provisioned you need to SSH into the vagrant mach
 # composer create-project silverstripe/installer html
 ```
 
-Once this has run, navigate to `http://localhost:8080` and Voila, a new SilverStripe site ready for you to play with.
+Once this has run, navigate to `http://localhost:8080` and voila, a new SilverStripe site ready for you to play with.
 
 ### Extra resources
 
