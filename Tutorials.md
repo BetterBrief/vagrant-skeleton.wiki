@@ -57,5 +57,5 @@ Once this has run, navigate to `http://localhost:8080` and Voila, a new SilverSt
 
 ### Extra resources
 
-- Installing ssh on Windows (so `vagrant ssh` works)
+- [Installing ssh on Windows](http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/) (so `vagrant ssh` works)
 - A gist with this guide in condensed form: https://gist.github.com/dhensby/8812916
