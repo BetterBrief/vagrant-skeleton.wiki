@@ -69,3 +69,11 @@ Once this has run, navigate to `http://localhost:8080` and voilà, a new SilverS
 
 - [Installing ssh on Windows](http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/) (so `vagrant ssh` works)
 - A gist with this guide in condensed form: https://gist.github.com/dhensby/8812916
+
+---
+
+## Common problems
+
+### My computer gets stuck trying to connect to the vagrant machine
+
+You need to enable virtualisation on your BIOS
